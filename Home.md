@@ -1,4 +1,4 @@
-Welcome to the Nature-s-Own-Art-Gallery wiki!
+### Welcome to the Nature-s-Own-Art-Gallery wiki!
 ![12](https://github.com/user-attachments/assets/12473f8f-602c-420b-a71f-7662f9ec29e8)
 ![1930s](https://github.com/user-attachments/assets/4991d993-42b3-4918-9d4e-a42d749be16c)
 ![A lot](https://github.com/user-attachments/assets/0ce8f2ab-faa8-4c69-a47b-87c6136b2018)
